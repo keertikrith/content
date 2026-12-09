@@ -1,0 +1,74 @@
+{
+  "title": "Money Autopsy #004: Kingfisher Airlines",
+  "voice": "Edmund",
+  "lines": [
+    {
+      "say": "[serious] An airline so glamorous, its owner was called the King of Good Times.",
+      "cap": "An airline so glamorous, its owner was called the King of Good Times."
+    },
+    {
+      "say": "Seven years later, its staff hadn't been paid in seven months.",
+      "cap": "7 years later, its staff hadn't been paid in 7 months."
+    },
+    {
+      "say": "May, two thousand five. Vijay Mallya launches Kingfisher Airlines.",
+      "cap": "May 2005. Vijay Mallya launches Kingfisher Airlines."
+    },
+    {
+      "say": "Two years later, he buys Air Deccan. A budget airline already losing money.",
+      "cap": "2 years later, he buys Air Deccan. A budget airline already losing money."
+    },
+    {
+      "say": "Kingfisher grows to around sixty planes. So do the losses.",
+      "cap": "Kingfisher grows to around 60 planes. So do the losses."
+    },
+    {
+      "say": "By twenty twelve, the money runs out. Salaries stop. Staff strike.",
+      "cap": "By 2012, the money runs out. Salaries stop. Staff strike."
+    },
+    {
+      "say": "October twentieth. Its flying licence is suspended.",
+      "cap": "October 20th. Its flying licence is suspended."
+    },
+    {
+      "say": "Seventeen banks, led by S B I, want over nine thousand crore rupees back.",
+      "cap": "17 banks, led by SBI, want over ₹9,000 crore back."
+    },
+    {
+      "say": "March second, twenty sixteen. The day banks go to the debt tribunal... Mallya leaves India.",
+      "cap": "March 2nd, 2016. The day banks go to the debt tribunal… Mallya leaves India."
+    },
+    {
+      "say": "In twenty nineteen, he becomes the first businessman declared a fugitive economic offender.",
+      "cap": "In 2019, he becomes the first businessman declared a fugitive economic offender."
+    },
+    {
+      "say": "The government says over fourteen thousand crore has been recovered from his assets.",
+      "cap": "The government says over ₹14,000 crore has been recovered from his assets."
+    },
+    {
+      "say": "Mallya says that's double what he owed. Banks say he still owes more.",
+      "cap": "Mallya says that's double what he owed. Banks say he still owes more."
+    },
+    {
+      "say": "He's still in the U K.",
+      "cap": "He's still in the UK."
+    },
+    {
+      "say": "[whispers] Cause of death... flying on borrowed money.",
+      "cap": "Cause of death: flying on borrowed money."
+    }
+  ],
+  "sources": {
+    "launch 9 May 2005, Mumbai-Delhi": "https://en.wikipedia.com/wiki/Kingfisher_Red",
+    "King of Good Times nickname; left India 2 Mar 2016": "https://time.com/4253543/vijay-mallya-india-billion-debt-kingfisher",
+    "Air Deccan was loss-making when bought in 2007": "https://wikiwand.com/en/articles/Kingfisher_Airlines",
+    "around 60 aircraft at peak": "https://flightglobal.com/indian-dgca-suspends-kingfishers-license/107492.article",
+    "staff unpaid 7 months; licence suspended 20 Oct 2012": "https://tribune.com.pk/story/454294/indias-kingfisher-has-flying-licence-suspended",
+    "17 banks led by SBI, over Rs 9,000 crore; left the day banks moved the DRT": "https://www.business-standard.com/article/news-ians/the-mallya-saga-up-to-his-arrest-in-london-117041801164_1.html",
+    "fugitive economic offender, Jan 2019, first businessman under the law": "https://dailytimes.com.pk/?p=341227",
+    "Rs 14,131.6 crore recovered (FM, Dec 2024); Mallya: DRT debt Rs 6,203 crore": "https://www.deccanherald.com/amp/story/india%2Fmallya-slams-fm-s-statement-on-seized-assets-says-will-seek-relief-3323716",
+    "banks: Rs 8,752 crore still recoverable (Oct 2026)": "https://www.businesstoday.in/infopage/leaders/vijay-mallya",
+    "still in the UK, facing extradition (Sep 2026)": "https://www.businesstoday.in/latest/corporate/story/legally-prohibited-from-leaving-uk-vijay-mallya-says-indian-govt-grossly-unjust-to-him-554132-2026-09-09"
+  }
+}
